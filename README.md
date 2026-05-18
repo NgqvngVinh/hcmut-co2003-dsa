@@ -45,7 +45,7 @@ hcmut-co2003-dsa/
     └── README.md
 ```
 
-## 👤 Author
+<!-- ## 👤 Author
 
 **Nguyễn Quang Vinh** — HCMUT, Khoa Khoa học và Kỹ thuật Máy tính
-GitHub: [@NgqvngVinh](https://github.com/NgqvngVinh)
+GitHub: [@NgqvngVinh](https://github.com/NgqvngVinh) -->
