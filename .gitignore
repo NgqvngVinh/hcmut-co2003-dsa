@@ -1,0 +1,25 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE per-user
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Private / confidential (assignment spec PDFs from HCMUT, personal reports, demo videos)
+# Track Markdown versions of specs instead (already present in docs/).
+*.pdf
+*.mp4
+*.mkv
+
+# Test scratch outputs
+test_output*.txt
