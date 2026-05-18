@@ -1,0 +1,43 @@
+# Build files
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.dylib
+
+# Build directories
+build/
+Debug/
+Release/
+x64/
+x86/
+out/
+
+# IDE files
+.vs/
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.db
+*.opendb
+.idea/
+*.iml
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PDF assignment files
+*.pdf
