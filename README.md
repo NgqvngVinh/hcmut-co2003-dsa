@@ -3,9 +3,9 @@
 > Coursework portfolio for **CO2003 — Data Structures & Algorithms**
 > Ho Chi Minh City University of Technology (HCMUT), Semester 243 (2024–2025)
 
-![C++](https://img.shields.io/badge/C%2B%2B-17-blue?style=flat-square&logo=c%2B%2B)
+<!-- ![C++](https://img.shields.io/badge/C%2B%2B-17-blue?style=flat-square&logo=c%2B%2B)
 ![Course](https://img.shields.io/badge/Course-CO2003-orange?style=flat-square)
-![Semester](https://img.shields.io/badge/Semester-243-lightgrey?style=flat-square)
+![Semester](https://img.shields.io/badge/Semester-243-lightgrey?style=flat-square) -->
 
 ## 📚 Assignments
 
