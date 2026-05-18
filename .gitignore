@@ -1,0 +1,37 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# VS Code
+.vscode/
+
+# Build directories
+build/
+bin/
+out/
+
+# Dataset (too large for git)
+*.csv
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Documentation (optional - remove if you want to include)
+docs/
+
+# Notes and drafts
+*.txt
+VT/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
